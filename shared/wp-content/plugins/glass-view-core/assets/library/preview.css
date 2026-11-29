@@ -1,0 +1,18 @@
+/* "Glass View library" button in Elementor's add-section areas (preview frame, TASKS D.3).
+   Same specificity as Elementor's `.elementor-editor-active .elementor-add-section-area-button`, plus one class. */
+.elementor-editor-active .elementor-add-section-area-button.glassview-library-add {
+	background-color: #070558;
+	color: #73cd0c;
+}
+.elementor-editor-active .elementor-add-section-area-button.glassview-library-add:hover,
+.elementor-editor-active .elementor-add-section-area-button.glassview-library-add:focus {
+	background-color: #12107a;
+	color: #73cd0c;
+}
+.glassview-library-add__mark {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+	line-height: 1;
+}

@@ -1,0 +1,1237 @@
+{
+	"version": 1,
+	"style": {
+		"grid": 24,
+		"stroke": 1.75,
+		"prefix": "gv-line-"
+	},
+	"categories": {
+		"industry": "Aluminum & glass",
+		"construction": "Construction & tools",
+		"business": "Business",
+		"contact": "Contact & location",
+		"interface": "Interface",
+		"media": "Media & files",
+		"nature": "Weather & energy"
+	},
+	"icons": [
+		{
+			"name": "window-fixed",
+			"label": "Window fixed",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "window-casement",
+			"label": "Window casement",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "window-sliding",
+			"label": "Window sliding",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "window-tilt-turn",
+			"label": "Window tilt turn",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "window-arched",
+			"label": "Window arched",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "door-hinged-glass",
+			"label": "Door hinged glass",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "door-sliding",
+			"label": "Door sliding",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "door-folding",
+			"label": "Door folding",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "door-revolving",
+			"label": "Door revolving",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "curtain-wall",
+			"label": "Curtain wall",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "facade-cladding",
+			"label": "Facade cladding",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "skylight",
+			"label": "Skylight",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "glass-pane",
+			"label": "Glass pane",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "glass-double",
+			"label": "Glass double",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "glass-safety",
+			"label": "Glass safety",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "glass-cutting",
+			"label": "Glass cutting",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "shower-enclosure",
+			"label": "Shower enclosure",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "glass-partition",
+			"label": "Glass partition",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "railing-glass",
+			"label": "Railing glass",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "louvers",
+			"label": "Louvers",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "pergola",
+			"label": "Pergola",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "canopy",
+			"label": "Canopy",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "roller-shutter",
+			"label": "Roller shutter",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "aluminum-profile",
+			"label": "Aluminum profile",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "extrusion",
+			"label": "Extrusion",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "measuring-tape",
+			"label": "Measuring tape",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "spirit-level",
+			"label": "Spirit level",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "suction-lifter",
+			"label": "Suction lifter",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "silicone-gun",
+			"label": "Silicone gun",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "crane",
+			"label": "Crane",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "inspection",
+			"label": "Inspection",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "water-test",
+			"label": "Water test",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "thermal-insulation",
+			"label": "Thermal insulation",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "soundproof",
+			"label": "Soundproof",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "warranty-window",
+			"label": "Warranty window",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "shop-drawing",
+			"label": "Shop drawing",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "maintenance",
+			"label": "Maintenance",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "steel-gate",
+			"label": "Steel gate",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "hinge",
+			"label": "Hinge",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "door-handle",
+			"label": "Door handle",
+			"category": "industry",
+			"source": "glass-view"
+		},
+		{
+			"name": "phone",
+			"label": "Phone",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "phone-call",
+			"label": "Phone call",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "smartphone",
+			"label": "Smartphone",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "mail",
+			"label": "Mail",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "mail-open",
+			"label": "Mail open",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "map-pin",
+			"label": "Map pin",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "map-pinned",
+			"label": "Map pinned",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "map",
+			"label": "Map",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "navigation",
+			"label": "Navigation",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "globe",
+			"label": "Globe",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "clock",
+			"label": "Clock",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "calendar",
+			"label": "Calendar",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "calendar-check",
+			"label": "Calendar check",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "message-circle",
+			"label": "Message circle",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "message-square",
+			"label": "Message square",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "send",
+			"label": "Send",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "at-sign",
+			"label": "At sign",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "headset",
+			"label": "Headset",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "printer",
+			"label": "Printer",
+			"category": "contact",
+			"source": "lucide"
+		},
+		{
+			"name": "menu",
+			"label": "Menu",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "x",
+			"label": "X",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "search",
+			"label": "Search",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "chevron-down",
+			"label": "Chevron down",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "chevron-up",
+			"label": "Chevron up",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "chevron-left",
+			"label": "Chevron left",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "chevron-right",
+			"label": "Chevron right",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "chevrons-right",
+			"label": "Chevrons right",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "arrow-right",
+			"label": "Arrow right",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "arrow-left",
+			"label": "Arrow left",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "arrow-up",
+			"label": "Arrow up",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "arrow-down",
+			"label": "Arrow down",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "arrow-up-right",
+			"label": "Arrow up right",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "move-right",
+			"label": "Move right",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "external-link",
+			"label": "External link",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "link",
+			"label": "Link",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "plus",
+			"label": "Plus",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "minus",
+			"label": "Minus",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "check",
+			"label": "Check",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "check-check",
+			"label": "Check check",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "circle-check",
+			"label": "Circle check",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "circle-x",
+			"label": "Circle x",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "circle-alert",
+			"label": "Circle alert",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "info",
+			"label": "Info",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "triangle-alert",
+			"label": "Triangle alert",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "circle-help",
+			"label": "Circle help",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "house",
+			"label": "House",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "layout-grid",
+			"label": "Layout grid",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "list",
+			"label": "List",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "filter",
+			"label": "Filter",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "sliders-horizontal",
+			"label": "Sliders horizontal",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "settings",
+			"label": "Settings",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "ellipsis",
+			"label": "Ellipsis",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "share-2",
+			"label": "Share 2",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "download",
+			"label": "Download",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "upload",
+			"label": "Upload",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "copy",
+			"label": "Copy",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "maximize-2",
+			"label": "Maximize 2",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "zoom-in",
+			"label": "Zoom in",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "eye",
+			"label": "Eye",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "lock",
+			"label": "Lock",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "user",
+			"label": "User",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "user-round",
+			"label": "User round",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "users",
+			"label": "Users",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "log-in",
+			"label": "Log in",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "log-out",
+			"label": "Log out",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "heart",
+			"label": "Heart",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "star",
+			"label": "Star",
+			"category": "interface",
+			"source": "lucide"
+		},
+		{
+			"name": "play",
+			"label": "Play",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "circle-play",
+			"label": "Circle play",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "pause",
+			"label": "Pause",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "volume-2",
+			"label": "Volume 2",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "image",
+			"label": "Image",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "images",
+			"label": "Images",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "camera",
+			"label": "Camera",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "video",
+			"label": "Video",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "film",
+			"label": "Film",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "file",
+			"label": "File",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "file-text",
+			"label": "File text",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "file-down",
+			"label": "File down",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "folder",
+			"label": "Folder",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "book-open",
+			"label": "Book open",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "newspaper",
+			"label": "Newspaper",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "quote",
+			"label": "Quote",
+			"category": "media",
+			"source": "lucide"
+		},
+		{
+			"name": "briefcase",
+			"label": "Briefcase",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "building",
+			"label": "Building",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "building-2",
+			"label": "Building 2",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "factory",
+			"label": "Factory",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "warehouse",
+			"label": "Warehouse",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "store",
+			"label": "Store",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "hand-coins",
+			"label": "Hand coins",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "handshake",
+			"label": "Handshake",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "award",
+			"label": "Award",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "trophy",
+			"label": "Trophy",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "medal",
+			"label": "Medal",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "badge-check",
+			"label": "Badge check",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "shield",
+			"label": "Shield",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "shield-check",
+			"label": "Shield check",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "thumbs-up",
+			"label": "Thumbs up",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "target",
+			"label": "Target",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "rocket",
+			"label": "Rocket",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "lightbulb",
+			"label": "Lightbulb",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "chart-line",
+			"label": "Chart line",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "chart-column",
+			"label": "Chart column",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "trending-up",
+			"label": "Trending up",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "percent",
+			"label": "Percent",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "wallet",
+			"label": "Wallet",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "credit-card",
+			"label": "Credit card",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "receipt",
+			"label": "Receipt",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "clipboard-list",
+			"label": "Clipboard list",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "clipboard-check",
+			"label": "Clipboard check",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "list-checks",
+			"label": "List checks",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "calculator",
+			"label": "Calculator",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "scale",
+			"label": "Scale",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "truck",
+			"label": "Truck",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "package",
+			"label": "Package",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "boxes",
+			"label": "Boxes",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "timer",
+			"label": "Timer",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "hourglass",
+			"label": "Hourglass",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "gauge",
+			"label": "Gauge",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "graduation-cap",
+			"label": "Graduation cap",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "user-check",
+			"label": "User check",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "hand-helping",
+			"label": "Hand helping",
+			"category": "business",
+			"source": "lucide"
+		},
+		{
+			"name": "leaf",
+			"label": "Leaf",
+			"category": "nature",
+			"source": "lucide"
+		},
+		{
+			"name": "recycle",
+			"label": "Recycle",
+			"category": "nature",
+			"source": "lucide"
+		},
+		{
+			"name": "sun",
+			"label": "Sun",
+			"category": "nature",
+			"source": "lucide"
+		},
+		{
+			"name": "sun-snow",
+			"label": "Sun snow",
+			"category": "nature",
+			"source": "lucide"
+		},
+		{
+			"name": "thermometer",
+			"label": "Thermometer",
+			"category": "nature",
+			"source": "lucide"
+		},
+		{
+			"name": "droplet",
+			"label": "Droplet",
+			"category": "nature",
+			"source": "lucide"
+		},
+		{
+			"name": "droplets",
+			"label": "Droplets",
+			"category": "nature",
+			"source": "lucide"
+		},
+		{
+			"name": "wind",
+			"label": "Wind",
+			"category": "nature",
+			"source": "lucide"
+		},
+		{
+			"name": "snowflake",
+			"label": "Snowflake",
+			"category": "nature",
+			"source": "lucide"
+		},
+		{
+			"name": "zap",
+			"label": "Zap",
+			"category": "nature",
+			"source": "lucide"
+		},
+		{
+			"name": "flame",
+			"label": "Flame",
+			"category": "nature",
+			"source": "lucide"
+		},
+		{
+			"name": "sparkles",
+			"label": "Sparkles",
+			"category": "nature",
+			"source": "lucide"
+		},
+		{
+			"name": "gem",
+			"label": "Gem",
+			"category": "nature",
+			"source": "lucide"
+		},
+		{
+			"name": "hammer",
+			"label": "Hammer",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "wrench",
+			"label": "Wrench",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "ruler",
+			"label": "Ruler",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "ruler-dimension-line",
+			"label": "Ruler dimension line",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "pencil-ruler",
+			"label": "Pencil ruler",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "drafting-compass",
+			"label": "Drafting compass",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "drill",
+			"label": "Drill",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "paint-roller",
+			"label": "Paint roller",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "paintbrush",
+			"label": "Paintbrush",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "pen-tool",
+			"label": "Pen tool",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "brick-wall",
+			"label": "Brick wall",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "construction",
+			"label": "Construction",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "hard-hat",
+			"label": "Hard hat",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "fence",
+			"label": "Fence",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "door-open",
+			"label": "Door open",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "door-closed",
+			"label": "Door closed",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "blinds",
+			"label": "Blinds",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "app-window",
+			"label": "App window",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "panels-top-left",
+			"label": "Panels top left",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "frame",
+			"label": "Frame",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "square-dashed",
+			"label": "Square dashed",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "scan",
+			"label": "Scan",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "grid-3x3",
+			"label": "Grid 3×3",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "layers",
+			"label": "Layers",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "box",
+			"label": "Box",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "shapes",
+			"label": "Shapes",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "crosshair",
+			"label": "Crosshair",
+			"category": "construction",
+			"source": "lucide"
+		},
+		{
+			"name": "house-plus",
+			"label": "House plus",
+			"category": "construction",
+			"source": "lucide"
+		}
+	]
+}

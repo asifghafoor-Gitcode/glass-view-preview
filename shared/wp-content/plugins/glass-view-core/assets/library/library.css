@@ -1,0 +1,123 @@
+/* Glass View library dialog in the Elementor editor (TASKS D.3). Neutral admin look; Glass View navy/green accents. */
+.gv-library {
+	--gvl-navy: #070558;
+	--gvl-green: #73cd0c;
+	--gvl-border: #d5d8dc;
+	--gvl-muted: #6d7882;
+	--gvl-bg: #fff;
+	--gvl-soft: #f1f3f5;
+	background: var(--gvl-bg);
+	border: 0;
+	border-radius: 8px;
+	box-shadow: 0 20px 60px rgb(0 0 0 / 35%);
+	color: #1f2124;
+	font: 13px/1.4 Roboto, Arial, Helvetica, sans-serif;
+	height: min(90vh, 900px);
+	max-width: none;
+	padding: 0;
+	width: min(94vw, 1280px);
+}
+.gv-library[open] { display: flex; flex-direction: column; }
+.gv-library::backdrop { background: rgb(0 0 0 / 60%); }
+
+.gv-library__head {
+	align-items: center;
+	border-block-end: 1px solid var(--gvl-border);
+	display: flex;
+	gap: 16px;
+	padding: 12px 16px;
+}
+.gv-library__title { align-items: center; display: flex; font-size: 15px; font-weight: 600; gap: 10px; margin: 0; white-space: nowrap; }
+.gv-library__mark {
+	align-items: center;
+	background: var(--gvl-navy);
+	border-radius: 6px;
+	color: var(--gvl-green);
+	display: inline-flex;
+	font-size: 11px;
+	font-weight: 700;
+	height: 28px;
+	justify-content: center;
+	letter-spacing: 0.02em;
+	width: 28px;
+}
+.gv-library__search { flex: 1; max-width: 420px; margin-inline-start: auto; }
+.gv-library__search input {
+	border: 1px solid var(--gvl-border);
+	border-radius: 4px;
+	font: inherit;
+	padding: 8px 10px;
+	width: 100%;
+}
+.gv-library__close {
+	background: none;
+	border: 0;
+	border-radius: 4px;
+	color: var(--gvl-muted);
+	cursor: pointer;
+	font-size: 18px;
+	padding: 6px 8px;
+}
+.gv-library__close:hover { background: var(--gvl-soft); color: #1f2124; }
+
+.gv-library__body { display: flex; flex: 1; min-height: 0; }
+.gv-library__nav { border-inline-end: 1px solid var(--gvl-border); flex: none; overflow-y: auto; padding: 12px 8px; width: 200px; }
+.gv-library__nav ul, .gv-library__grid { list-style: none; margin: 0; padding: 0; }
+.gv-library__nav button {
+	align-items: center;
+	background: none;
+	border: 0;
+	border-radius: 4px;
+	color: inherit;
+	cursor: pointer;
+	display: flex;
+	font: inherit;
+	justify-content: space-between;
+	padding: 8px 10px;
+	text-align: start;
+	width: 100%;
+}
+.gv-library__nav button:hover { background: var(--gvl-soft); }
+.gv-library__nav button[aria-pressed="true"] { background: var(--gvl-navy); color: #fff; }
+.gv-library__n { color: var(--gvl-muted); font-size: 11px; }
+.gv-library__nav button[aria-pressed="true"] .gv-library__n { color: var(--gvl-green); }
+
+.gv-library__main { display: flex; flex: 1; flex-direction: column; min-width: 0; overflow-y: auto; padding: 16px; }
+.gv-library__hint { color: var(--gvl-muted); margin: 0 0 12px; }
+.gv-library__count { color: #1f2124; font-weight: 600; }
+.gv-library__grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.gv-library__item {
+	background: var(--gvl-bg);
+	border: 1px solid var(--gvl-border);
+	border-radius: 6px;
+	color: inherit;
+	cursor: pointer;
+	display: flex;
+	flex-direction: column;
+	font: inherit;
+	gap: 2px;
+	overflow: hidden;
+	padding: 0 0 10px;
+	text-align: start;
+	transition: border-color 0.15s, box-shadow 0.15s;
+	width: 100%;
+}
+.gv-library__item:hover { border-color: var(--gvl-navy); box-shadow: 0 6px 18px rgb(7 5 88 / 15%); }
+.gv-library__item[aria-busy="true"] { cursor: progress; opacity: 0.6; }
+.gv-library__thumb { aspect-ratio: 16 / 10; background: var(--gvl-soft); display: block; margin-block-end: 8px; overflow: hidden; }
+/* Full width, top-aligned: wide sections are never cropped at the sides; tall ones are cut at the bottom. */
+.gv-library__thumb img { display: block; height: auto; width: 100%; }
+.gv-library__name { font-weight: 600; padding: 0 12px; }
+.gv-library__cat { color: var(--gvl-muted); font-size: 12px; padding: 0 12px; }
+.gv-library__empty { color: var(--gvl-muted); grid-column: 1 / -1; padding: 40px 0; text-align: center; }
+.gv-library__status { margin: 12px 0 0; min-height: 1.4em; }
+
+.gv-library :focus-visible { outline: 2px solid var(--gvl-navy); outline-offset: 2px; }
+.gv-library__nav button[aria-pressed="true"]:focus-visible { outline-color: var(--gvl-green); }
+
+@media (max-width: 782px) {
+	.gv-library__body { flex-direction: column; }
+	.gv-library__nav { border-block-end: 1px solid var(--gvl-border); border-inline-end: 0; width: auto; }
+	.gv-library__nav ul { display: flex; flex-wrap: wrap; gap: 4px; }
+	.gv-library__nav button { width: auto; }
+}

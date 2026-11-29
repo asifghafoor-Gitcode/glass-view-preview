@@ -1,0 +1,169 @@
+/*
+ * Glass View Forms — front-end form styles (ARCH §6). Uses the theme's --gv-* tokens, with brand fallbacks so the
+ * form also looks right without the Glass View theme. In the theme's `components` layer, so theme utilities still
+ * win; the submit button uses the theme's .gv-btn classes.
+ *
+ * Contrast (RULES §4): text charcoal/navy on white; error text stays charcoal with a red marker (red text is
+ * 4.45:1 — never used alone for small text); focus ring navy.
+ */
+@layer components {
+	.gv-form {
+		--gvf-text: var(--gv-text-strong, #333333);
+		--gvf-muted: var(--gv-text, #606060);
+		--gvf-heading: var(--gv-heading, #070558);
+		--gvf-border: var(--gv-gray, #606060);
+		--gvf-surface: var(--gv-white, #ffffff);
+		--gvf-error: var(--gv-red, #df372c);
+		--gvf-focus: var(--gv-focus, #070558);
+		--gvf-radius: var(--gv-radius-btn, 0.625rem);
+
+		color: var(--gvf-text);
+		display: grid;
+		font-family: var(--gv-font-sans, "Poppins", Arial, sans-serif);
+		gap: 1.25rem;
+		max-width: 48rem;
+	}
+
+	.gv-form :where(p, ul, fieldset) { margin: 0; }
+
+	.gv-form__note,
+	.gv-form__help {
+		color: var(--gvf-muted);
+		font-size: 0.9375rem;
+	}
+
+	.gv-form__grid {
+		display: grid;
+		gap: 1.25rem;
+	}
+
+	@media (min-width: 40rem) {
+		.gv-form__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+		.gv-form__field--full { grid-column: 1 / -1; }
+	}
+
+	.gv-form__field {
+		align-content: start;   /* a taller neighbour (e.g. with help text) must not stretch this control */
+		display: grid;
+		gap: 0.375rem;
+		min-width: 0;
+	}
+
+	.gv-form__field fieldset {
+		border: 0;
+		display: grid;
+		gap: 0.375rem;
+		min-width: 0;
+		padding: 0;
+	}
+
+	.gv-form__label {
+		color: var(--gvf-heading);
+		font-weight: 600;
+		padding: 0;
+	}
+
+	.gv-form__req {
+		color: var(--gvf-heading);
+		margin-inline-start: 0.25rem;
+	}
+
+	.gv-form__control {
+		background: var(--gvf-surface);
+		border: 2px solid var(--gvf-border);   /* gray on white 6.3:1 — clearly visible input boundary */
+		border-radius: var(--gvf-radius);
+		box-sizing: border-box;
+		color: var(--gvf-text);
+		font: inherit;
+		font-size: 1rem;                         /* ≥ 16 px: no zoom on iOS */
+		line-height: 1.5;
+		min-height: 2.75rem;                     /* 44 px touch target */
+		padding: 0.5rem 0.875rem;
+		width: 100%;
+	}
+
+	.gv-form__control::placeholder { color: var(--gvf-muted); opacity: 1; }
+
+	textarea.gv-form__control { min-height: 8rem; resize: vertical; }
+
+	.gv-form__control:focus-visible,
+	.gv-form__option input:focus-visible,
+	.gv-form__consent input:focus-visible {
+		outline: 3px solid var(--gvf-focus);
+		outline-offset: 2px;
+	}
+
+	.gv-form__options {
+		display: grid;
+		gap: 0.5rem;
+	}
+
+	.gv-form__option,
+	.gv-form__consent {
+		align-items: start;
+		display: flex;
+		gap: 0.625rem;
+	}
+
+	.gv-form__option input,
+	.gv-form__consent input {
+		accent-color: var(--gvf-heading);
+		flex: none;
+		height: 1.5rem;
+		margin: 0;
+		width: 1.5rem;
+	}
+
+	.gv-form__consent a { color: var(--gvf-heading); }
+
+	/* Errors: charcoal text + red marker and border (never red text alone). */
+	.gv-form__error {
+		border-inline-start: 4px solid var(--gvf-error);
+		color: var(--gvf-text);
+		font-size: 0.9375rem;
+		font-weight: 500;
+		padding-inline-start: 0.5rem;
+	}
+
+	.gv-form__error[hidden] { display: none; }
+
+	.has-error .gv-form__control { border-color: var(--gvf-error); }
+
+	.gv-form__summary {
+		border: 2px solid var(--gvf-error);
+		border-radius: var(--gvf-radius);
+		padding: 1rem 1.25rem;
+	}
+
+	.gv-form__summary[hidden] { display: none; }
+	.gv-form__summary:focus-visible { outline: 3px solid var(--gvf-focus); outline-offset: 2px; }
+	.gv-form__summary-title { color: var(--gvf-heading); font-weight: 600; }
+	.gv-form__summary ul { margin-block-start: 0.5rem; padding-inline-start: 1.25rem; }
+	.gv-form__summary a { color: var(--gvf-heading); }
+
+	/* Honeypot: off-screen (not display:none, which some bots skip). */
+	.gv-form__hp {
+		block-size: 1px;
+		inline-size: 1px;
+		inset-inline-start: -10000px;
+		overflow: hidden;
+		position: absolute;
+	}
+
+	.gv-form { position: relative; }
+	.gv-form__control--short { max-inline-size: 10rem; }
+	.gv-form__captcha { gap: 0.5rem; }
+	.gv-form__captcha-fallback { display: grid; gap: 0.375rem; }
+	.gv-form__captcha-fallback[hidden] { display: none; }
+
+	.gv-form__actions { display: flex; flex-wrap: wrap; gap: 1rem; }
+
+	.gv-form__status:empty { display: none; }
+	.gv-form__status:focus-visible { outline: 3px solid var(--gvf-focus); outline-offset: 2px; }
+	.gv-form__status {
+		border-inline-start: 4px solid var(--gv-green, #73cd0c);
+		color: var(--gvf-text);
+		font-weight: 500;
+		padding: 0.75rem 1rem;
+	}
+}

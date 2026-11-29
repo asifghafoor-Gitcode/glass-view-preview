@@ -1,0 +1,58 @@
+/*
+ * Glass View Jobs — job list and job page. Theme tokens with brand fallbacks; in the theme's components layer.
+ * No JavaScript. Links in text are underlined (WCAG 1.4.1).
+ */
+@layer components {
+	.gv-jobs { display: grid; gap: 1.5rem; }
+
+	.gv-jobs__list {
+		display: grid;
+		gap: 1rem;
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+
+	.gv-job {
+		background: var(--gv-surface, #ffffff);
+		border: 1px solid var(--gv-border, #e1e3e5);
+		border-inline-start: 4px solid var(--gv-accent, #73cd0c);
+		border-radius: var(--gv-radius-card, 1rem);
+		display: grid;
+		gap: 0.5rem;
+		padding: 1.25rem 1.5rem;
+	}
+
+	.gv-job :where(h2, h3, h4, p, ul) { margin: 0; }
+
+	.gv-job__title a {
+		color: var(--gv-heading, #070558);
+		text-decoration: none;
+	}
+
+	.gv-job__title a:hover,
+	.gv-job__title a:focus-visible { text-decoration: underline; }
+
+	.gv-job__summary { color: var(--gv-text, #606060); }
+
+	.gv-job__apply,
+	.gv-jobs__open { color: var(--gv-text-strong, #333333); }
+
+	.gv-job__apply a,
+	.gv-jobs__open a,
+	.gv-job__back a {
+		color: var(--gv-link, #070558);
+		font-weight: 600;
+		overflow-wrap: anywhere;
+		text-decoration: underline;
+		text-underline-offset: 0.15em;
+	}
+
+	.gv-job--single {
+		border-inline-start-width: 4px;
+		margin-block-start: 2rem;
+	}
+
+	.gv-job__role { padding-inline-start: 1.25rem; }
+	.gv-job__role li + li { margin-block-start: 0.375rem; }
+}

@@ -1,0 +1,97 @@
+{
+  "assets/css/app.css": {
+    "file": "assets/style-Dw8xIOJw.css",
+    "name": "style",
+    "names": [
+      "style.css"
+    ],
+    "src": "assets/css/app.css",
+    "isEntry": true,
+    "assets": [
+      "assets/comfortaa-variable-CLB3k12Y.woff2",
+      "assets/poppins-300-BHNGq8si.woff2",
+      "assets/poppins-400-ajoX9ACZ.woff2",
+      "assets/poppins-400-italic-DbguBX8w.woff2",
+      "assets/poppins-500-jOkWiG3Y.woff2",
+      "assets/poppins-600-Dnkp7gr3.woff2",
+      "assets/poppins-700-BJzZ9FTj.woff2"
+    ]
+  },
+  "assets/css/block-editor.css": {
+    "file": "assets/block-editor-C_jvx_SD.css",
+    "name": "block-editor",
+    "names": [
+      "block-editor.css"
+    ],
+    "src": "assets/css/block-editor.css",
+    "isEntry": true,
+    "assets": [
+      "assets/comfortaa-variable-CLB3k12Y.woff2",
+      "assets/poppins-300-BHNGq8si.woff2",
+      "assets/poppins-400-ajoX9ACZ.woff2",
+      "assets/poppins-400-italic-DbguBX8w.woff2",
+      "assets/poppins-500-jOkWiG3Y.woff2",
+      "assets/poppins-600-Dnkp7gr3.woff2",
+      "assets/poppins-700-BJzZ9FTj.woff2"
+    ]
+  },
+  "assets/css/editor.css": {
+    "file": "assets/editor-Ou37jziH.css",
+    "name": "editor",
+    "names": [
+      "editor.css"
+    ],
+    "src": "assets/css/editor.css",
+    "isEntry": true
+  },
+  "assets/fonts/comfortaa-variable.woff2": {
+    "file": "assets/comfortaa-variable-CLB3k12Y.woff2",
+    "src": "assets/fonts/comfortaa-variable.woff2"
+  },
+  "assets/fonts/poppins-300.woff2": {
+    "file": "assets/poppins-300-BHNGq8si.woff2",
+    "src": "assets/fonts/poppins-300.woff2"
+  },
+  "assets/fonts/poppins-400-italic.woff2": {
+    "file": "assets/poppins-400-italic-DbguBX8w.woff2",
+    "src": "assets/fonts/poppins-400-italic.woff2"
+  },
+  "assets/fonts/poppins-400.woff2": {
+    "file": "assets/poppins-400-ajoX9ACZ.woff2",
+    "src": "assets/fonts/poppins-400.woff2"
+  },
+  "assets/fonts/poppins-500.woff2": {
+    "file": "assets/poppins-500-jOkWiG3Y.woff2",
+    "src": "assets/fonts/poppins-500.woff2"
+  },
+  "assets/fonts/poppins-600.woff2": {
+    "file": "assets/poppins-600-Dnkp7gr3.woff2",
+    "src": "assets/fonts/poppins-600.woff2"
+  },
+  "assets/fonts/poppins-700.woff2": {
+    "file": "assets/poppins-700-BJzZ9FTj.woff2",
+    "src": "assets/fonts/poppins-700.woff2"
+  },
+  "assets/js/app.js": {
+    "file": "assets/app-BnhzRh6s.js",
+    "name": "app",
+    "src": "assets/js/app.js",
+    "isEntry": true,
+    "dynamicImports": [
+      "assets/js/components/slider.js",
+      "assets/js/components/lightbox.js"
+    ]
+  },
+  "assets/js/components/lightbox.js": {
+    "file": "assets/lightbox-EN5q9mcL.js",
+    "name": "lightbox",
+    "src": "assets/js/components/lightbox.js",
+    "isDynamicEntry": true
+  },
+  "assets/js/components/slider.js": {
+    "file": "assets/slider-JNN3WKy2.js",
+    "name": "slider",
+    "src": "assets/js/components/slider.js",
+    "isDynamicEntry": true
+  }
+}
